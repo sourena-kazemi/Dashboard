@@ -1,0 +1,9 @@
+FrontEnd/node_modules
+FrontEnd/.DS_Store
+FrontEnd/dist
+FrontEnd/dist-ssr
+FrontEnd/*.local
+FrontEnd/count.txt
+FrontEnd/.env
+FrontEnd/.nitro
+FrontEnd/.tanstack
